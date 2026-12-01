@@ -71,7 +71,7 @@ const CinematicChapter: React.FC<{chapter: Chapter; index: number}> = ({chapter,
   const move = interpolate(localFrame,[0,duration*fps],[12,0],clamp);
   const split = layout === "split";
   const math = layout === "equation";
-  const canvasWidth = split ? 1200 : math ? 1270 : 1430;
+  const canvasWidth = split ? 1200 : math ? 1160 : 1310;
   const diagramOpacity = 0.70 + 0.30 * intro;
   const pulse = 0.9 + 0.1 * Math.sin(seconds * 0.24);
   return <AbsoluteFill style={{color:C.white, fontFamily:sans, overflow:"hidden"}}>
